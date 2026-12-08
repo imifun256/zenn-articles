@@ -3,7 +3,7 @@ title: "Discord MODを渡り歩いて、Fifixに落ち着いた話"
 emoji: "🎨"
 type: "tech"
 topics: ["discord", "android", "fifix"]
-published: false
+published: true
 ---
 
 # はじめに
