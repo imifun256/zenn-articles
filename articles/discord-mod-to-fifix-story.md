@@ -60,14 +60,14 @@ https://github.com/fyfixCOM/fifix
 
 パッチを当てると、Discordの設定の中にFifix Hubという項目が増える。機能のオン・オフは全部ここ。アプリの中で切り替えられる機能は182個あって、ぼくは95個入れてる。
 
-![Fifix Hub](/images/10-hub.jpg)
-![Features一覧](/images/11-features.jpg)
+![Fifix Hub](/images/10-hub-c.jpg)
+![Features一覧](/images/11-features-c.jpg)
 
 プラグイン方式と一番違うのは、機能を自分で探して集めなくていいところ。全部入ってて、設定する場所も1か所だけ。これが楽だった！
 
 # テーマが多い
 
-![Extensions & Styling](/images/12-extensions-styling.jpg)
+![Extensions & Styling](/images/12-extensions-styling-c.jpg)
 
 テーマは選べるものが多い。
 
@@ -75,7 +75,7 @@ https://github.com/fyfixCOM/fifix
 
 他にも、真っ黒にするAMOLEDテーマ、壁紙に合わせて色が変わるMaterial You、普通はNitroがいるグラデーションのテーマをそのまま使うやつ、とかがある。
 
-![Custom themes](/images/13-custom-themes.jpg)
+![Custom themes](/images/13-custom-themes-c.jpg)
 
 ぼくが一番うれしかったのは、RevengeとかVendettaとかBunnyで使われてたテーマ（JSONファイルのやつ）がそのまま読み込めること。前のMODで使ってたテーマを持ってこれるから、乗り換えるのが全然つらくなかった。
 
@@ -83,8 +83,8 @@ https://github.com/fyfixCOM/fifix
 
 # アイコンも多い
 
-![Icon packs 1](/images/14-icon-packs-1.jpg)
-![Icon packs 2](/images/15-icon-packs-2.jpg)
+![Icon packs 1](/images/14-icon-packs-1-c.jpg)
+![Icon packs 2](/images/15-icon-packs-2-c.jpg)
 
 アプリの中のアイコンの見た目を変えるやつが、最初から10種類入ってる。Rosiecord、MD3、Solar、Deco、Material Two Tone、Iconsax Bulkあたり。
 
@@ -94,7 +94,7 @@ https://github.com/fyfixCOM/fifix
 
 # フォントが変えられる
 
-![Font設定](/images/16-font.jpg)
+![Font設定](/images/16-font-c.jpg)
 
 フォントは、スマホ自体のフォントを使うか、手持ちのフォントファイルを読み込むか、どっちか選べる。ファイルはTTF、OTF、TTCで、32MBまで。絵文字だけ別のフォントにすることもできて、そっちは64MBまで。
 
@@ -116,28 +116,28 @@ Aliucordの126.21と比べなくても、355.10は新しい方だと思う。
 
 パッチの一覧のページでFifixを選ぶ。同じ画面にVenus（79個、351.11用）も並んでる。
 
-![パッチ一覧](/images/01-install-bundle-list.jpg)
+![パッチ一覧](/images/01-install-bundle-list-c.jpg)
 
 「Open in Morphe」を押すと、Morphe Managerに登録される。
 
-![ソース追加](/images/02-install-add-source.jpg)
-![ソース追加済み](/images/03-install-source-added.jpg)
+![ソース追加](/images/02-install-add-source-c.jpg)
+![ソース追加済み](/images/03-install-source-added-c.jpg)
 
 ## 2. Discordと、合うバージョンを用意する
 
 ManagerのAppsの一覧からDiscordを選ぶ。
 
-![Apps一覧](/images/04-install-manager-apps.jpg)
+![Apps一覧](/images/04-install-manager-apps-c.jpg)
 
 必要なのは355.10。スマホに入ってるDiscordがそれより新しい場合（ぼくの場合はv357.14のベータ版だった）も、この画面で探す手伝いをしてくれる。
 
-![APKバージョン選択](/images/05-install-apk-version.jpg)
+![APKバージョン選択](/images/05-install-apk-version-c.jpg)
 
 ## 3. パッチを選ぶ
 
 195個の中から使うものを選ぶ。ぼくは95個にした。
 
-![パッチ選択](/images/06-install-patch-select.jpg)
+![パッチ選択](/images/06-install-patch-select-c.jpg)
 
 ここで1つ注意。この一覧には「Account Risk」と書かれたパッチが6個ある。クエストを自動で終わらせる、バッジを自動で取る、消した跡が残らないように消す、編集した表示を消す、チャンネルを一気に消す、使ってる機種を偽る、といったもの。
 
@@ -147,14 +147,14 @@ ManagerのAppsの一覧からDiscordを選ぶ。
 
 アプリの名前とパッケージ名を変えると、純正のDiscordと並べて入れられる。ぼくは名前を「Discord Fifix」にして、パッケージ名はcom.discord.fifixにした。アプリアイコンの色や画像もここで変えられる。
 
-![Custom branding](/images/07-install-branding.jpg)
-![Custom branding アイコン色](/images/08-install-branding-icons.jpg)
+![Custom branding](/images/07-install-branding-c.jpg)
+![Custom branding アイコン色](/images/08-install-branding-icons-c.jpg)
 
 ## 5. 入れる
 
 パッチが終わるとこの画面になるので、「Install」を押して終わり。
 
-![パッチ完了](/images/09-install-patched.jpg)
+![パッチ完了](/images/09-install-patched-c.jpg)
 
 # 元をたどる話（Venus → Bettercord → Fifix）
 
